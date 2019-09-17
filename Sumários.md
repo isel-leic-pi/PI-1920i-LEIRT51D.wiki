@@ -97,4 +97,11 @@ _17-09-2019 (12:30/14h00 - G.2.21)_
 
 ---
 
+**Recursos**
+
+- [Código da aula]()
+- [Eloquent Java Script - Capítulo 3](https://eloquentjavascript.net/03_functions.html)
+
+---
+
 
