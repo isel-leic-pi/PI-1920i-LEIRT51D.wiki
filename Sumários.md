@@ -15,19 +15,6 @@ _09-09-2019 (11:00/14h00 - G.2.06)_
 - Documentação suplementar: [nodeschool.io](https://nodeschool.io/) e [github.com/maxogden/art-of-node](https://github.com/maxogden/art-of-node)
 ---
 
-**Recursos**
-
-- [Código da aula](https://github.com/isel-leic-pi/PI-1920i-LI52D/commit/85b8626910aef0c6db09308da83b6ded81b8bc0d)
-
-- [Node.js](https://nodejs.org/)
-- [V8 wiki](https://github.com/v8/v8/wiki)
-- [ECMA-262](https://www.ecma-international.org/publications/files/ECMA-ST/Ecma-262.pdf) - Especificação/norma da linguagem JavaScript (aka. ECMAScript)
-- [npm](https://www.npmjs.com/)
-- [nodeschool.io](https://nodeschool.io/)
-- [TPC 01](TPC#tpc-01)
-
----
-
 # Aula 02 - Introdução. Linguagem JavaScript: Variáveis e *scope*, tipos primitivos e objetos
 
 _16-09-2019 (11:00/14h00 - G.2.06)_
