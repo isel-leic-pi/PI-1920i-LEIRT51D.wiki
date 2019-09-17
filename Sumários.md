@@ -1,5 +1,5 @@
 - [Aula 01 - Apresentação](#aula-01---apresenta%c3%a7%c3%a3o)
-- [Aula 02 - Introdução. Linguagem JavaScript: Variáveis e *scope*, tipos primitivos e objetos](#aula-02---linguagem-javascript-vari%c3%a1veis-e-scope-tipos-primitivos-e-objetos)
+- [Aula 02 - Enquadramento da UC de PI. Linguagem JavaScript: Variáveis e *scope*, tipos primitivos e objetos](#aula-02---enquadramento-da-uc-de-pi-linguagem-javascript-vari%c3%a1veis-e-scope-tipos-primitivos-e-objetos)
 
 ---
 
@@ -15,7 +15,7 @@ _09-09-2019 (11:00/14h00 - G.2.06)_
 - Documentação suplementar: [nodeschool.io](https://nodeschool.io/) e [github.com/maxogden/art-of-node](https://github.com/maxogden/art-of-node)
 ---
 
-# Aula 02 - Introdução. Linguagem JavaScript: Variáveis e *scope*, tipos primitivos e objetos
+# Aula 02 - Enquadramento da UC de PI. Linguagem JavaScript: Variáveis e *scope*, tipos primitivos e objetos
 
 _16-09-2019 (11:00/14h00 - G.2.06)_
 
