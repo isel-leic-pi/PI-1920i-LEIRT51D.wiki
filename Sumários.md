@@ -1,6 +1,7 @@
 - [Aula 01 - Apresentação](#aula-01---apresenta%c3%a7%c3%a3o)
 - [Aula 02 - Enquadramento da UC de PI. Linguagem JavaScript: Variáveis e *scope*, tipos primitivos e objetos](#aula-02---enquadramento-da-uc-de-pi-linguagem-javascript-vari%c3%a1veis-e-scope-tipos-primitivos-e-objetos)
 - [Aula 03 - Linguagem JavaScript: Funções](#aula-04---linguagem-javascript-fun%C3%A7%C3%B5es)
+
 ---
 
 # Aula 01 - Apresentação.
