@@ -9,7 +9,7 @@ Todas as notícias da turma LEIRT51D de PI são publicadas nesta página.
 
 <small>_17/09/2019_</small>
 
-Para formação dos grupos devem preencher num grupo disponível desta [*worksheet*](https://docs.google.com/spreadsheets/d/1agtqnGaFHBABIAKt-3R1f_eXEl3wIYgakK7jZ-Vjd8E/edit#gid=0):
+Para formação dos grupos devem preencher num grupo disponível desta [*worksheet*](https://docs.google.com/spreadsheets/d/1cvCWSMPef0j38asts_Is8IYrON2rFGhso01CklF8TSA/edit?usp=sharing):
 
 1. O número de aluno do ISEL de cada um dos elementos do grupo - coluna `Número aluno`
 2. O utilizador no Github de cada elemento do grupo - coluna `User Github`
