@@ -1,12 +1,13 @@
 - [Aula 01 - Apresentação](#aula-01---apresenta%c3%a7%c3%a3o)
 - [Aula 02 - Enquadramento da UC de PI. Linguagem JavaScript: Variáveis e *scope*, tipos primitivos e objetos](#aula-02---enquadramento-da-uc-de-pi-linguagem-javascript-vari%c3%a1veis-e-scope-tipos-primitivos-e-objetos)
 - [Aula 03 - Linguagem JavaScript: Funções](#aula-03---linguagem-javascript-fun%C3%A7%C3%B5es)
-
+- [Aula 04 - Linguagem JavaScript: Funções (continuação)](#aula-04---linguagem-javascript-fun%c3%a7%c3%b5es-continua%c3%a7%c3%a3o)
+- [Aula 05 - Aula prática](#aula-pratica)
 ---
 
 # Aula 01 - Apresentação.
 
-_09-09-2019 (11:00/14h00 - G.2.06)_
+_09-09-2019_
 
 **Sumário**
 
@@ -18,7 +19,7 @@ _09-09-2019 (11:00/14h00 - G.2.06)_
 
 # Aula 02 - Enquadramento da UC de PI. Linguagem JavaScript: Variáveis e *scope*, tipos primitivos e objetos
 
-_16-09-2019 (11:00/14h00 - G.2.06)_
+_16-09-2019_
 
 - World Wide Web (WWW)
   - História
@@ -70,7 +71,6 @@ _16-09-2019 (11:00/14h00 - G.2.06)_
 
 **Recursos**
 
-- [Código da aula]()
 - World Wide Web - [Proposta original](https://www.w3.org/History/1989/proposal.html) de *Tim Berners-Lee*
 - [Node.js](https://nodejs.org/)
 - [npm](https://www.npmjs.com/)
@@ -81,7 +81,7 @@ _16-09-2019 (11:00/14h00 - G.2.06)_
 
 # Aula 03 - Linguagem JavaScript: Funções
 
-_17-09-2019 (12:30/14h00 - G.2.21)_
+_17-09-2019_
 
 - As funções são declaradas como literais que criam um valor função. 2 formas (existe uma 3ª forma):
   - função sem nome - definição de função - e.g. `function () {}` (função anónima)
@@ -99,8 +99,57 @@ _17-09-2019 (12:30/14h00 - G.2.21)_
 
 **Recursos**
 
-- [Código da aula]()
 - [Eloquent Java Script - Capítulo 3](https://eloquentjavascript.net/03_functions.html)
+
+---
+
+# Aula 04 - Linguagem JavaScript: Funções (continuação)
+
+_23-09-2019_
+
+- Todas as funções recebem dois parâmetros implícitos: `this` e `arguments`
+- `arguments` é uma coleção com o mesmo comportamento de _array_ mas sem os seus métodos
+
+- 4 formas de chamar uma função:
+  1. Como uma função -- this igual ao objeto global ou `undefined` (se em modo `strict`)
+  2. Como um método -- this igual ao target e.g. `target.methodName()`
+  3. Como construtor -- this igual ao objeto criado e.g. `new funcName()`
+  4. com apply() ou call()
+
+- Função Construtora - Chamada realizada com o operador prefixo `new`
+  - O operador `new` altera o significado do `this` que refere o objecto criado;
+  - O construtor retorna implicitamente o novo objecto (`this`) a não ser que haja retorno explícito;
+  - Função Construtora --- tem uma propriedade explícita `prototype`;
+  - Utilização de `Function::call()` para chamar um construtor "base"
+
+- _Prototypes_
+  - Objeto ––– `constructor` –––> função Construtora (código) ––– `prototype` –––> objeto Protótipo.
+  - O protótipo tem a semântica do padrão de desenho Prototype
+  - O protótipo serve de “modelo” à criação de novos objectos
+  - Cada objecto tem uma propriedade implícita que refere o seu protótipo.
+  - Exemplos de actualização do `prototype` e reflexo nos objectos com esse `prototype`
+  - _Properties Lookup_ (**o objecto tem precedência sobre o protótipo**)
+    - Primeiro procura no objecto uma propriedade com o nome igual
+    - Caso não encontre, então procura no prototype uma propriedade com esse nome
+prototype chain
+  - Sobreposição de propriedades e comportamento do _prototype chain_
+- Modo `strict`
+
+---
+
+**Recursos**
+
+- [Eloquent Java Script - Capítulo 6](https://eloquentjavascript.net/06_object.html)
+- [strict mode](http://devdocs.io/javascript/strict_mode)
+
+---
+
+## <a name="aula-pratica">Aula 05 - Aula Prática</a>
+_24-09-2019_ 
+
+Esclarecimento de dúvidas dos workshops:
+* [Javascripting](https://github.com/sethvincent/javascripting)
+* [Functional Javascript](https://github.com/timoxley/functional-javascript-workshop)
 
 ---
 
