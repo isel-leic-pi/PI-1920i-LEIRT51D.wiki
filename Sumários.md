@@ -4,6 +4,9 @@
 - [Aula 04 - Linguagem JavaScript: Funções (continuação)](#aula-04---linguagem-javascript-fun%c3%a7%c3%b5es-continua%c3%a7%c3%a3o)
 - [Aula 05 - Aula prática](#aula-pratica)
 - [Aula 06 - Node.js: Introdução](#aula-06)
+- [Aula 07 - Node.js: Módulo `fs` e `net`, objecto `process`. Criação de módulos.](#aula-07)
+- [Aula 08 - Node.js: Networking e EventEmitter](#aula-08)
+
 ---
 
 # Aula 01 - Apresentação.
@@ -186,4 +189,39 @@ Distinção entre modelo de chamada **síncrono** versus **assíncrono**.
   - `require(‘nome’)` -- incorpora um módulo Node na forma de um objecto.
   - **módulo** -- biblioteca Javascript que disponibiliza funcionalidades.
   - `fs = require('fs')` -- módulo _file system_
+---
+
+## <a name="aula-07">Aula 07 - Node.js: Módulo `fs` e `net`. Criação de módulos</a> 
+
+_07-10-2019_ 
+
+- Módulo `fs` - Monitorização de atividade no *filesystem*
+- `process.argv` - _arguments vector_ -- argumentos da linha de comando.
+- **Idiomatic Node.js callback convention** -- `(err, data) => void`:
+  - Sucesso: `err` é `null` ou `undefined`
+  - Falha: `err` tem um objeto `Error`
+- Definição de um módulo en Node.js
+  - É exportado o que estiver em `module.exports`
+  - Esta propriedade é iniciada com um objeto vazio.
+  - Podem ser acrescentadas propriedades a esse objeto: Exº `module.exports.prop1 = ...`
+  - O objeto pode ser substituído por um novo: Exº `module.exports = ...`
+  - É comum módulos retornarem um objeto função: Exº `module.exports = function() { }`
+---
+  - Serviços de Rede: 1) **ligam** _endpoints_ e 2) **transmitem** dados entre os endpoints.
+  - Serviços Socket TCP, servidor - cliente:
+    - servidor - _bind_ num porto com número.
+    - clientes - _connect_ ao porto do servidor.  
+  - _Networking_, modulo `require(‘net’)`
+    - `server = require(‘net’).createServer(socket => void )`
+    - `server.listen(port)` -- vincula o port especificado
+    - `net.Socket` e `net.Server` são do tipo `EventEmitter` e permitem escutar nos eventos. e.g. 
+  `socket.on('close', () => void)`
+---
+## <a name="aula-08">Aula 08 - Node.js: Networking e EventEmitter</a> 
+
+_08-10-2019_
+  - Continuação da aula anterior
+  - Módulo `events`
+    - Classe de objetos `EventEmitter`
+
 ---
