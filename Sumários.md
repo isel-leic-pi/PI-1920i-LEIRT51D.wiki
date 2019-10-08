@@ -3,6 +3,7 @@
 - [Aula 03 - Linguagem JavaScript: Funções](#aula-03---linguagem-javascript-fun%C3%A7%C3%B5es)
 - [Aula 04 - Linguagem JavaScript: Funções (continuação)](#aula-04---linguagem-javascript-fun%c3%a7%c3%b5es-continua%c3%a7%c3%a3o)
 - [Aula 05 - Aula prática](#aula-pratica)
+- [Aula 06 - Node.js: Introdução](#aula-06)
 ---
 
 # Aula 01 - Apresentação.
@@ -153,4 +154,36 @@ Esclarecimento de dúvidas dos workshops:
 
 ---
 
+## <a name="aula-06">Aula 06 - Node.js: Introdução</a> 
 
+_30-09-2019_ 
+
+- Node.js:  Google's **V8 JavaScript engine** + **event loop** + **low-level I/O API**;
+- **Event Loop** para executar **operações** (na forma de **callbacks**) quando um **evento** ocorre.
+- _Felix Geisendörfer_: “everything runs in parallel except your code.”
+- Vários **callbacks** podem responder a um mesmo evento, **mas só um** é executado em cada instante – **sequencialmente**.
+- Os **callbacks NÃO são interrompidos por outros callbacks**, nem correm em paralelo com outros callbacks.
+- Do ponto de vista da linguagem JavaScript o Node.js oferece um ambiente _single-threaded_.
+- Todas as operações de I/O do Node.js podem ser executadas em paralelo e.g. ler ficheiros; pedidos HTTP,….
+- As operações de I/O usam técnicas **non-blocking**.
+
+---
+
+Distinção entre os modelos:
+
+- single-threaded com IO bloqueante
+- _multi-threaded_
+- single-threaded com IO não-bloqueante assíncrono
+
+Distinção entre modelo de chamada **síncrono** versus **assíncrono**.
+
+- Esquematização num diagrama de sequência que evidencia a diferença entre o modelo de chamada síncrono vs assíncrono.
+- Exemplo de bloqueio da thread principal Node.js
+  
+---
+
+- Módulos em Node.js
+  - `require(‘nome’)` -- incorpora um módulo Node na forma de um objecto.
+  - **módulo** -- biblioteca Javascript que disponibiliza funcionalidades.
+  - `fs = require('fs')` -- módulo _file system_
+---
