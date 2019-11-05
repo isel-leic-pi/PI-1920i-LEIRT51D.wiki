@@ -6,6 +6,7 @@
 - [Aula 06 - Node.js: Introdução](#aula-06)
 - [Aula 07 - Node.js: Módulo `fs` e `net`, objecto `process`. Criação de módulos.](#aula-07)
 - [Aula 08 - Node.js: Networking e EventEmitter](#aula-08)
+- [ElasticSearch](#elastic)
 
 ---
 
@@ -225,3 +226,28 @@ _08-10-2019_
     - Classe de objetos `EventEmitter`
 
 ---
+## <a name="elastic">Elastic Search</a>
+
+* ElasticSearch - _schema-free_ + RESTful + NoSQL
+* ElasticSearch - Armazena e indexa documentos JSON via HTTP
+* _run_: `> elasticsearch`
+* RESTFull - baseado em HTTP + recursos identificados por URI
+  * HTTP GET - retorna um recurso
+  * HTTP PUT - actualiza um recurso identificado por um URI
+  * HTTP POST - quando o URI não é conhecido
+  * HTTP DELETE - remove um recurso
+* Elastic - Recursos = Documentos JSON
+* Documentos JSON URI = `elastic host``/``indice``/``type`
+   * `curl http://localhost:9200/_cat` -- informação do cluster
+   * `curl http://localhost:9200/_cat/indices` -- listar índices
+   * `curl http://localhost:9200/_all` -- detalhes de todos os índice
+   * `curl http://localhost:9200/books` -- detalhes de um índice, e.g. `books`
+   * `curl http://localhost:9200/books/_search` -- listar documentos de um índice, e.g. `books`
+   * `curl http://localhost:9200/books/book/pg1001` -- detalhes de um documento com `_id` = `pg1001` e `type` = `book`
+* Manipular: 
+   * `curl -X PUT http://localhost:9200/books` -- Criar um índice, e.g. `books`
+   * `curl -X DELETE http://localhost:9200/books/book/pg1001` -- Apagar o documento com `_id` = `pg1001`
+   * `curl -X POST` versus `PUT` para criar um documento com o conteúdo do ficheiro `The-Art-of-War.json`.
+
+---
+
